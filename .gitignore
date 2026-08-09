@@ -1,0 +1,13 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mac OS files
+.DS_Store
+
+# Data / Model checkpoints
+*.pt
+*.pth
+stocknet-dataset/
+vocab.json
